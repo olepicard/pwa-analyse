@@ -1,0 +1,68 @@
+{
+  "id": "./",
+  "name": "PolitiScan — Décryptage Vidéo",
+  "short_name": "PolitiScan",
+  "description": "PWA Android de décryptage politique, fact-checking et pluralisme pour vidéos YouTube et Instagram partagées.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "fr",
+  "dir": "ltr",
+  "theme_color": "#0f172a",
+  "background_color": "#0b0f17",
+  "categories": ["news", "education", "politics"],
+  "launch_handler": {
+    "client_mode": ["navigate-existing", "auto"]
+  },
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "share_target": {
+    "action": "./",
+    "method": "GET",
+    "enctype": "application/x-www-form-urlencoded",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "shortcuts": [
+    {
+      "name": "Scanner une vidéo",
+      "short_name": "Scanner",
+      "url": "./#scanner",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Mes fiches d'analyse",
+      "short_name": "Fiches",
+      "url": "./#fiches",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Qui a dit quoi",
+      "short_name": "Comparateur",
+      "url": "./#comparateur",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
