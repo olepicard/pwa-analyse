@@ -21,7 +21,7 @@ PWA mobile-first inspirée de l'esprit de **My Politics** (`mypolitics.fr`), cap
 
 ## Déploiement GitHub Pages (`https://olepicard.github.io/pwa-analyse/`)
 
-Le workflow `.github/workflows/pages.yml` publie automatiquement la version statique 100 % hors-ligne à chaque `push` sur `main`.
+Le dépôt est configuré pour être publié directement en site statique depuis la branche `main` (`/`) avec `.nojekyll`.
 
 ### Configurer GIS (Google Identity Services) sur Android / GitHub Pages
 
